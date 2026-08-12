@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Tomcom - Portfolio',
-  description: 'Deep Learning Engineer & Data Scientist Portfolio',
+  title: 'Tomcom - Portfolio | EdgeOne Makers',
+  description: 'Deep Learning Engineer & Data Scientist Portfolio · Demo only · EdgeOne Makers',
+  keywords: "EdgeOne Makers, Demo only",
 };
 
 export default function RootLayout({
